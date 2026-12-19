@@ -45,17 +45,31 @@ print("sum of two numbers is:", add())
 1. a function scope is how acess function data
 2. a function scope is two types to aceess data
 3. **function type**
-    -local scope
-    -global scope
+    -local scope variables
+    -global scope variables
 
 4.**local scope**
     -access data incide of function body ie. called local scope
     -
 
-
+5.**global scope
 # function are re-usable ?
 
 1. a function is reusable one module to another in python
 2. we can reused code one module to anothwe module via function
 
 **syntex**
+
+
+# types of function
+
+    -user-defined function
+    -pre-defiend function
+
+# how to call function 
+
+ there two way to call any function
+
+1. function call by value
+2. function call by refrence
+
