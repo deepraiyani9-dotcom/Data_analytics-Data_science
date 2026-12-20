@@ -10,4 +10,4 @@ WITH RECURSIVE CalendarDays AS (
     WHERE day_date < DATE_ADD(CURDATE(), INTERVAL 6 DAY)
 )
 SELECT day_date
-FROM CalendarDays;
+FROM CalendarDays;  
