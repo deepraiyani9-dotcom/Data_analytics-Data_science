@@ -1,0 +1,41 @@
+
+# Python virtual environments
+**/venv/
+**/.venv/
+**/env/
+**/ENV/
+**/groww_app/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Installed libraries
+site-packages/
+
+# Python build
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+
+# Environment variables
+.env
+.env.*
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

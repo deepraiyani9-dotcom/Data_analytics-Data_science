@@ -1,0 +1,47 @@
+
+import csv
+
+sorted_vehicles = sorted(
+    vehicles,
+    key=lambda vehicle: vehicle.resale_estimate(),
+    reverse=True
+)
+
+with open("two_wheeler_estimates.csv", "w", newline="") as file:
+    writer = csv.writer(file)
+
+    writer.writerow([
+        "type",
+        "model",
+        "age_years",
+        "resale_estimate_inr"
+    ])
+
+    for vehicle in sorted_vehicles:
+        writer.writerow([
+            type(vehicle).__name__,
+            vehicle.model_name,
+            2026 - vehicle.reg_year,
+            round(vehicle.resale_estimate(), 2)
+        ])
+
+print("\nCSV File Created Successfully!")
+
+
+# Read CSV File and Confirm 6 Data Rows
+
+with open("two_wheeler_estimates.csv", "r") as file:
+    reader = csv.reader(file)
+
+    rows = list(reader)
+
+    print("\nCSV Data:")
+    for row in rows:
+        print(row)
+
+    print("\nTotal Data Rows:", len(rows) - 1)
+
+    if len(rows) - 1 == 6:
+        print("CSV Verification Successful!")
+    else:
+        print("CSV Verification Failed!")
